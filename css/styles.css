@@ -118,6 +118,52 @@ footer {
   margin-right: 2rem;
 }
 
+.acciones-header {
+  display: none;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-toggle {
+  width: 4.4rem;
+  height: 4.4rem;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: 1px solid #dfbca3;
+  border-radius: 0.8rem;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 2.2rem;
+  height: 0.2rem;
+  background-color: #f5ebdd;
+  border-radius: 0.2rem;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(0.7rem) rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-0.7rem) rotate(-45deg);
+}
+
+.nav-toggle:focus-visible {
+  outline: 2px solid #dfbca3;
+  outline-offset: 3px;
+}
+
 /* Alineación limpia de los enlaces del menú */
 .header-nav a {
   font-family: "Plus Jakarta Sans", sans-serif;
@@ -932,21 +978,79 @@ footer .footer-list {
     padding: 1rem;
   }
 
-  /* Ajustes de Navegación */
+  /* Navegación compacta con menú desplegable */
   header {
-    flex-direction: column;
-    gap: 1.5rem;
-    padding: 1rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0.8rem 1.5rem;
+  }
+
+  .div-logo {
+    margin-left: 0;
+  }
+
+  .img-logo {
+    width: 6.5rem;
+    height: 6.5rem;
+  }
+
+  .acciones-header {
+    display: flex;
+  }
+
+  .enlace-carrito-movil {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 0;
+    color: #f5ebdd;
+  }
+
+  .header-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0 1.5rem 1.5rem;
+    background-color: #3e2723;
+    border-top: 1px solid #5d4037;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-1rem);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+  }
+
+  .header-nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
   }
 
   .header-nav ul {
-    flex-wrap: wrap;
-    justify-content: center;
-    padding: 0;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .header-nav li {
+    width: 100%;
+  }
+
+  .header-nav a {
+    display: block;
+    width: 100%;
+    padding: 1.4rem 0;
+    border-bottom: 1px solid rgba(223, 188, 163, 0.25);
+  }
+
+  .header-nav li:last-child a {
+    border-bottom: none;
   }
 
   .header-nav .enlace-carrito {
-    padding: 1rem;
+    display: none;
   }
 
   /* Ajustes del carrito */
