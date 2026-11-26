@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubrí nuestros cafés artesanales: espresso, americano, cappuccino, flat white, mokaccino y bombón. Pedí online.">
+    <meta name="keywords" content="cafés, espresso, americano, cappuccino, flat white, mokaccino, bombón, Tierra y Tueste">
+    <meta name="author" content="Pilar - Talento Tech">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Productos - Tierra & Tueste">
+    <meta property="og:description" content="Nuestros cafés artesanales, preparados con dedicación para cada momento.">
+    <meta name="twitter:card" content="summary">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>Productos - Tierra & Tueste</title>
+</head>
+    
+<body class="bg-primary">
+    <header>
+        <div class="div-logo">
+            <a class="logo" href="../index.html">
+                <img src="../img/logo5.png" alt="Logo Tierra &amp; Tueste" class="img-logo">
+            </a>
+        </div>
+        <nav class="header-nav">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./productos.html">Productos</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+                <li>
+                    <a class="enlace-carrito" href="./carrito.html" aria-label="Ver carrito">
+                        <svg class="icono-carrito" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span>Carrito</span>
+                        <span class="contador-carrito" data-contador-carrito>0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="inicio">
+        <section>
+            <h1>Nuestros Productos</h1>
+            <p class="parrafo">
+                Descubre nuestra selección de cafés preparados con dedicación. 
+                Cada taza está pensada para transformar tu momento en una experiencia especial.
+            </p>
+            
+            <!-- BADGE DE RESEÑAS -->
+            <a href="#resenas" class="resenas-badge">
+                <span class="estrellas-badge">★★★★★</span>
+                <span class="texto-badge">Reseñas de nuestros clientes</span>
+            </a>
+        </section>
+        
+        <section>
+            <h2 class="titulo-productos text-secondary">Nuestros Cafés</h2>
+            <p class="estado-productos" id="estado-productos" role="status">Cargando productos…</p>
+            <div class="contenedor-tarjetas" id="contenedor-productos" aria-live="polite"></div>
+        </section>
+    </main>
+    
+    <!-- SECCIÓN DE RESEÑAS (agregada aquí) -->
+    <section id="resenas" class="resenas">
+        <p class="marca-resenas">TIERRA &amp; TUESTE</p>
+        <h2 class="titulo-resenas">Lo que dicen nuestros clientes</h2>
+        <p class="texto-resenas">Cada taza, una experiencia especial.</p>
+        
+        <div class="contenedor-resenas">
+            <!-- RESEÑA 1 -->
+            <article class="tarjeta-resena">
+                <img src="../img/capu.jpg" alt="Taza de cappuchino" class="img-resena">
+                <div class="contenido-resena">
+                    <p class="estrellas"><span role="img" aria-label="5 de 5 estrellas">★★★★★</span></p>
+                    <h3 class="nombre-cliente">Lucía Fernández</h3>
+                    <blockquote class="comentario">
+                        «El cappuccino es delicioso y la espuma tiene una textura increíble. ¡Volveré pronto!»
+                    </blockquote>
+                </div>  
+            </article>
+            
+            <!-- RESEÑA 2 -->
+            <article class="tarjeta-resena">
+                <img src="../img/espresso3.jpg" alt="Taza de espresso" class="img-resena">
+                <div class="contenido-resena">
+                    <p class="estrellas"><span role="img" aria-label="5 de 5 estrellas">★★★★★</span></p>
+                    <h3 class="nombre-cliente">Mateo González</h3>
+                    <blockquote class="comentario">
+                        «El espresso es intenso y aromático, perfecto para comenzar el día.»
+                    </blockquote>
+                </div>  
+            </article>
+            
+            <!-- RESEÑA 3 -->
+            <article class="tarjeta-resena">
+                <img src="../img/flat.jpg" alt="Taza de café flat white" class="img-resena">
+                <div class="contenido-resena">
+                    <p class="estrellas"><span role="img" aria-label="4 de 5 estrellas">★★★★☆</span></p>
+                    <h3 class="nombre-cliente">Camila Torres</h3>
+                    <blockquote class="comentario">
+                        «Un lugar acogedor y un café muy rico. El flat white es mi favorito.»
+                    </blockquote>
+                </div>  
+            </article>
+        </div>
+    </section>
+    
+    <footer>
+        <p>© 2026 · Sitio web realizado por Pilar para Talento Tech</p>
+        <nav>
+            <ul class="footer-list">
+                <li>
+                    <img src="../img/whatsapp.png" alt="logo whatsapp">
+                    <img src="../img/instagram.png" alt="logo instagram">
+                </li>
+            </ul>
+        </nav>
+    </footer> 
+    <script type="module" src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Revisá tu carrito de compras en Tierra & Tueste: cantidades, subtotales, total y vaciado con un clic.">
+    <meta name="keywords" content="carrito de compras, pedido online, cafés, Tierra y Tueste, total">
+    <meta name="author" content="Pilar - Talento Tech">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Carrito - Tierra & Tueste">
+    <meta property="og:description" content="Tu pedido de cafés artesanales, listo para revisar antes de finalizar.">
+    <meta name="twitter:card" content="summary">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>Carrito - Tierra & Tueste</title>
+</head>
+<body class="bg-primary">
+    <header>
+        <div class="div-logo">
+            <a class="logo" href="../index.html">
+                <img src="../img/logo5.png" alt="Logo Tierra &amp; Tueste" class="img-logo">
+            </a>
+        </div>
+        <nav class="header-nav">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./productos.html">Productos</a></li>
+                <li><a href="./productos.html#resenas">Reseñas</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+                <li>
+                    <a class="enlace-carrito" href="./carrito.html" aria-label="Ver carrito">
+                        <svg class="icono-carrito" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span>Carrito</span>
+                        <span class="contador-carrito" data-contador-carrito>0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="carrito-seccion">
+            <h1 class="titulo-carrito text-secondary">Tu Carrito</h1>
+
+            <div class="carrito-vacio" id="carrito-vacio" hidden>
+                <p class="parrafo">Todavía no agregaste productos a tu carrito.</p>
+                <div class="acciones-carrito-vacio">
+                    <a href="./productos.html" class="btn bg-secondary text-dark btn-volver">Ver Productos</a>
+                    <a href="../index.html" class="btn-inicio btn-volver-inicio">Volver al Inicio</a>
+                </div>
+            </div>
+
+            <div class="carrito-contenido" id="carrito-contenido" hidden>
+                <div class="lista-carrito" id="lista-carrito"></div>
+
+                <div class="resumen-carrito">
+                    <p class="total-carrito">Total: <span id="total-carrito">$0 ARS</span></p>
+                    <div class="acciones-resumen">
+                        <button type="button" class="btn bg-secondary text-dark" id="vaciar-carrito">Vaciar Carrito</button>
+                        <button type="button" class="btn bg-secondary text-dark" id="finalizar-compra">Finalizar compra</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 · Sitio web realizado por Pilar para Talento Tech</p>
+        <nav>
+            <ul class="footer-list">
+                <li>
+                    <img src="../img/whatsapp.png" alt="Icono de WhatsApp">
+                    <img src="../img/instagram.png" alt="Icono de Instagram">
+                </li>
+            </ul>
+        </nav>
+    </footer>
+    <script type="module" src="../js/script.js"></script>
+</body>
+</html>

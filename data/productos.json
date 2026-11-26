@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Espresso",
+    "descripcion": "Café puro, con una rica capa de crema natural. Su intenso aroma y sabor, ideal para los amantes del café fuerte.",
+    "precio": 4000,
+    "imagen": "img/Espresso.jpg",
+    "categoria": "Cafés"
+  },
+  {
+    "id": 2,
+    "nombre": "Americano",
+    "descripcion": "Café suave, aromático y agradable lo convierte en una opción perfecta para disfrutar del café en cualquier momento del día.",
+    "precio": 5000,
+    "imagen": "img/Americano.jpg",
+    "categoria": "Cafés"
+  },
+  {
+    "id": 3,
+    "nombre": "Cappuccino",
+    "descripcion": "El clásico italiano: una mezcla perfecta de espresso intenso, leche vaporizada y una corona de espuma suave y esponjosa.",
+    "precio": 6000,
+    "imagen": "img/Capuchino.jpg",
+    "categoria": "Cafés"
+  },
+  {
+    "id": 4,
+    "nombre": "Flat White",
+    "descripcion": "Balance perfecto entre intenso espresso y leche finamente texturizada con una microespuma sedosa.",
+    "precio": 6500,
+    "imagen": "img/flat%20white.jpeg",
+    "categoria": "Cafés"
+  },
+  {
+    "id": 5,
+    "nombre": "Mokaccino",
+    "descripcion": "Irresistible combinación de espresso, leche vaporizada, con un delicioso toque de chocolate dulce.",
+    "precio": 7500,
+    "imagen": "img/Mokaccino.jpg",
+    "categoria": "Cafés"
+  },
+  {
+    "id": 6,
+    "nombre": "Bombón",
+    "descripcion": "Espresso intenso con leche condensada, dulce y cremoso. Que combina a la perfección el sabor fuerte del café.",
+    "precio": 8500,
+    "imagen": "img/Bombon.png",
+    "categoria": "Cafés"
+  }
+]

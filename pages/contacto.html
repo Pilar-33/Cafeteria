@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactá con Tierra & Tueste: enviá tu mensaje y encontranos en Av. de Mayo 825, CABA.">
+    <meta name="keywords" content="contacto, cafetería, Tierra y Tueste, Av. de Mayo, CABA, mensaje">
+    <meta name="author" content="Pilar - Talento Tech">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contacto - Tierra & Tueste">
+    <meta property="og:description" content="Escribinos y te respondemos a la brevedad. Estamos en Av. de Mayo 825, CABA.">
+    <meta name="twitter:card" content="summary">
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" 
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>CONTACTO - CAFETERÍA</title>
+</head>
+<body class="bg-primary">
+    <header>
+        <div class="div-logo">
+            <a class="logo" href="../index.html" >
+                <img src="../img/logo5.png" alt="Logo Tierra &amp; Tueste" class="img-logo">
+            </a>
+        </div>
+        
+        <nav class="header-nav">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./productos.html">Productos</a></li>
+                <li><a href="./productos.html#resenas">Reseñas</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+                <li>
+                    <a class="enlace-carrito" href="./carrito.html" aria-label="Ver carrito">
+                        <svg class="icono-carrito" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span>Carrito</span>
+                        <span class="contador-carrito" data-contador-carrito>0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="contacto">
+            <h1 class="titulo-contacto text-secondary">Contactanos</h1>
+            
+            <form class="form-contacto" id="form-contacto" action="https://formspree.io/f/xyewvlko" method="POST" autocomplete="off" novalidate>
+    
+                <input type="hidden" name="_next" value="gracias.html">
+
+                <div class="grupo-input">
+                    <label for="nombre">Nombres y Apellidos:</label>
+                    <input id="nombre" type="text" name="nombre" placeholder="Juan Pérez" autocomplete="off" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="email">Correo electrónico:</label>
+                    <input id="email" type="email" name="email" placeholder="ejemplo@palchonat.com" autocomplete="off" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="message" autocomplete="off" required></textarea>
+                </div>
+
+                <button class="btn bg-secondary text-dark" type="submit">Enviar</button>
+            </form>
+            
+            <!-- AQUÍ VA EL MAPA CON EL IFRAME -->
+            <div class="mapa-contenedor">
+                <h2>Nuestra Ubicación</h2>
+                <p class="direccion">
+                    <svg class="icono-ubicacion" 
+                         xmlns="http://www.w3.org/2000/svg" 
+                         viewBox="0 0 24 24" 
+                         fill="currentColor"
+                    >
+                        <path d="M12 2C8.13 2 5 5.13 5 9
+                                 c0 5.25 7 13 7 13
+                                 s7-7.75 7-13
+                                 c0-3.87-3.13-7-7-7
+                                 zm0 9.5
+                                 c-1.38 0-2.5-1.12-2.5-2.5
+                                 s1.12-2.5 2.5-2.5 
+                                 2.5 1.12 2.5 2.5
+                                 -1.12 2.5-2.5 2.5z"/>
+                    </svg>
+                    Av. de Mayo 825, CABA
+                </p>
+                
+                <iframe 
+                    title="Ubicación de la cafetería"
+                    src="https://maps.google.com/maps?q=Av.%20de%20Mayo%20825,%20CABA&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                    allowfullscreen
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>© 2026 · Sitio web realizado por Pilar para Talento Tech</p>
+        <nav>
+            <ul class="footer-list">
+                <li>
+                    <img src="../img/whatsapp.png" alt="logo whatsapp">
+                    <img src="../img/instagram.png" alt="logo instagram">
+                </li>
+            </ul>
+        </nav>
+    </footer> 
+	
+    <script type="module" src="../js/script.js"></script>
+</body>
+</html>
